@@ -85,6 +85,8 @@ const translations = {
     inspectorStackLabel: "Tecnologias aplicadas",
     sectionExperience: "Experiência",
     experienceNote: "2019 até o momento",
+    timelineNavAria: "Linha do tempo profissional",
+    tlPeriod1: "2023–Atual",
     exp1Title: "Desenvolvedor Full Stack (.NET / Angular)",
     exp1Org: "NTT DATA, alocado no Itaú Unibanco · Uberlândia, MG",
     exp1Period: "Jul 2023 a Atual",
@@ -224,6 +226,8 @@ const translations = {
     inspectorStackLabel: "Applied technologies",
     sectionExperience: "Experience",
     experienceNote: "2019 to present",
+    timelineNavAria: "Career timeline",
+    tlPeriod1: "2023–Present",
     exp1Title: "Full Stack Developer (.NET / Angular)",
     exp1Org: "NTT DATA, allocated at Itaú Unibanco · Uberlândia, MG",
     exp1Period: "Jul 2023 to Present",
@@ -631,4 +635,52 @@ copyEmailBtn?.addEventListener("click", async () => {
 /* Print / Save PDF action */
 document.getElementById("print-cv-btn")?.addEventListener("click", () => {
   window.print();
+});
+
+/* Experience sticky career timeline scroll-spy */
+const timelineLinks = Array.from(document.querySelectorAll(".timeline-link"));
+const experienceItems = timelineLinks
+  .map((link) => {
+    const id = link.dataset.target;
+    return id ? document.getElementById(id) : null;
+  })
+  .filter(Boolean);
+
+function setActiveTimelineLink(activeId) {
+  timelineLinks.forEach((link) => {
+    const isActive = link.dataset.target === activeId;
+    link.classList.toggle("is-active", isActive);
+    if (isActive) {
+      link.setAttribute("aria-current", "location");
+    } else {
+      link.removeAttribute("aria-current");
+    }
+  });
+}
+
+if (experienceItems.length > 0 && "IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      const visible = entries
+        .filter((entry) => entry.isIntersecting)
+        .sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+      if (visible[0]?.target?.id) {
+        setActiveTimelineLink(visible[0].target.id);
+      }
+    },
+    {
+      rootMargin: "-18% 0px -62% 0px",
+      threshold: 0,
+    }
+  );
+
+  experienceItems.forEach((item) => observer.observe(item));
+}
+
+timelineLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    if (link.dataset.target) {
+      setActiveTimelineLink(link.dataset.target);
+    }
+  });
 });

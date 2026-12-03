@@ -149,8 +149,9 @@
   }
 
   section[id],
-  div[id="arquitetura"] {
-    scroll-margin-block-start: 5.25rem;
+  div[id="arquitetura"],
+  li[id^="exp-"] {
+    scroll-margin-block-start: 5.5rem;
   }
 }
 
@@ -553,6 +554,100 @@
   .rail-note {
     font-size: var(--text-sm);
     color: var(--ink-muted);
+  }
+
+  /* Sticky Career Timeline in Experience Rail */
+  .career-timeline {
+    margin-block-start: 1.5rem;
+  }
+
+  .career-timeline-list {
+    position: relative;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .career-timeline-list::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 0.34375rem;
+    inset-block: 0.875rem;
+    inline-size: 1px;
+    background-color: var(--rule-strong);
+  }
+
+  .timeline-link {
+    position: relative;
+    display: flex;
+    align-items: flex-start;
+    gap: 0.875rem;
+    padding-block: 0.5rem;
+    text-decoration: none;
+    color: var(--ink-muted);
+    transition: color 180ms var(--ease-out);
+  }
+
+  .timeline-link:hover {
+    color: var(--ink-primary);
+  }
+
+  .timeline-dot {
+    position: relative;
+    z-index: 1;
+    flex-shrink: 0;
+    inline-size: 0.75rem;
+    block-size: 0.75rem;
+    margin-block-start: 0.25rem;
+    border-radius: 50%;
+    background-color: var(--bg-void);
+    border: 1.5px solid var(--rule-strong);
+    transition: border-color 180ms var(--ease-out), background-color 180ms var(--ease-out), box-shadow 180ms var(--ease-out);
+  }
+
+  .timeline-link:hover .timeline-dot {
+    border-color: var(--ink-primary);
+  }
+
+  .timeline-link.is-active .timeline-dot {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    box-shadow: 0 0 0 4px rgba(232, 159, 67, 0.16);
+  }
+
+  .timeline-link-copy {
+    display: flex;
+    flex-direction: column;
+    gap: 0.0625rem;
+    line-height: 1.3;
+  }
+
+  .timeline-year {
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--ink-muted);
+    transition: color 180ms var(--ease-out);
+  }
+
+  .timeline-company {
+    font-family: var(--font-display);
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--ink-muted);
+    transition: color 180ms var(--ease-out);
+  }
+
+  .timeline-link:hover .timeline-company {
+    color: var(--ink-primary);
+  }
+
+  .timeline-link.is-active .timeline-year {
+    color: var(--accent);
+  }
+
+  .timeline-link.is-active .timeline-company {
+    color: var(--ink-primary);
   }
 
   /* Experience Timeline */
@@ -1083,6 +1178,10 @@
       position: static;
     }
 
+    .career-timeline {
+      display: none;
+    }
+
     .project-showcase.is-reversed .visual-stage {
       order: 0;
     }
@@ -1153,6 +1252,11 @@
     .site-header,
     .arch-node,
     .screen-frame,
+    .blueprint-frame,
+    .timeline-link,
+    .timeline-dot,
+    .timeline-year,
+    .timeline-company,
     .secondary-project,
     .skill-group {
       transition: none;
@@ -1231,7 +1335,8 @@
     .site-footer,
     .image-lightbox,
     .skip-link,
-    .rail-note {
+    .rail-note,
+    .career-timeline {
       display: none !important;
     }
 
