@@ -10,7 +10,7 @@ const architectureLayers = {
     backend: {
       scope: "Sistemas financeiros críticos, APIs RESTful em Clean e Hexagonal Architecture, rotinas batch (Control-M) e plataformas SaaS multitenant.",
       context: "Cartões e Custódia (Itaú Unibanco), FarmWay e Safrion (Linksis), Banco Modal, Hub e MotorHub.",
-      stack: "C# · .NET 8 · ASP.NET Core · VB.NET · NestJS · Fastify · Java · EF Core · Dapper · TypeORM · Drizzle",
+      stack: "C# · .NET 8 · ASP.NET Core · VB.NET · Java · Spring Boot · Node.js · Fastify · SQL Server · EF Core · Dapper · Drizzle",
     },
     messaging: {
       scope: "Arquitetura orientada a eventos, processamento assíncrono de alta concorrência e filas com rate limiting e controle de backpressure.",
@@ -37,7 +37,7 @@ const architectureLayers = {
     backend: {
       scope: "Critical financial systems, Clean and Hexagonal Architecture APIs, Control-M batch jobs, and multi-tenant SaaS platforms.",
       context: "Cards & Custody (Itaú Unibanco), FarmWay & Safrion (Linksis), Banco Modal, Hub, and MotorHub.",
-      stack: "C# · .NET 8 · ASP.NET Core · VB.NET · NestJS · Fastify · Java · EF Core · Dapper · TypeORM · Drizzle",
+      stack: "C# · .NET 8 · ASP.NET Core · VB.NET · Java · Spring Boot · Node.js · Fastify · SQL Server · EF Core · Dapper · Drizzle",
     },
     messaging: {
       scope: "Event-driven architecture, high-concurrency asynchronous processing, and rate-limited queues with backpressure control.",
@@ -70,7 +70,7 @@ const translations = {
     navContact: "Contato",
     heroRole: "Desenvolvedor Full Stack (.NET, TypeScript e AWS)",
     heroThesis:
-      "Desenvolvedor desde 2019 atuando em sistemas financeiros críticos de alto volume (Itaú Unibanco e Banco Modal), APIs em .NET, NestJS e Java, interfaces em Angular e Next.js, mensageria com Kafka/SQS, cloud AWS/Cloudflare Edge e engenharia de IA aplicada (RAG, orquestração de subagentes e MCP).",
+      "Desenvolvedor desde 2019 atuando em sistemas financeiros críticos de alto volume (Itaú Unibanco e Banco Modal), APIs em .NET, Java e Node.js, interfaces em Angular e Next.js, mensageria com Kafka/SQS, cloud AWS/Cloudflare Edge e engenharia de IA aplicada (RAG, orquestração de subagentes e MCP).",
     printCv: "Salvar currículo em PDF",
     archTitle: "Topologia de sistemas em produção",
     archHint: "Selecione uma camada para inspecionar a atuação real",
@@ -211,7 +211,7 @@ const translations = {
     navContact: "Contact",
     heroRole: "Full Stack Software Engineer (.NET, TypeScript & AWS)",
     heroThesis:
-      "Software developer since 2019 working on high-volume critical financial systems (Itaú Unibanco and Banco Modal), .NET, NestJS, and Java APIs, Angular and Next.js interfaces, Kafka/SQS messaging, AWS & Cloudflare Edge cloud, and applied AI engineering (RAG, subagent orchestration, and MCP).",
+      "Software developer since 2019 working on high-volume critical financial systems (Itaú Unibanco and Banco Modal), .NET, Java, and Node.js APIs, Angular and Next.js interfaces, Kafka/SQS messaging, AWS & Cloudflare Edge cloud, and applied AI engineering (RAG, subagent orchestration, and MCP).",
     printCv: "Save resume as PDF",
     archTitle: "Production systems topology",
     archHint: "Select any layer to inspect real production scope",
