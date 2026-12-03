@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <title>Breno Fortunato | Engenharia Full Stack (.NET, TypeScript, AWS)</title>
+  <meta name="description" content="Portfólio e currículo de Breno Fortunato, Engenheiro de Software Full Stack especializado em sistemas financeiros críticos, .NET, Angular, Next.js, NestJS, AWS e arquitetura Edge.">
+  <link rel="canonical" href="https://breno-fortunato.dev/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://breno-fortunato.dev/">
+  <meta property="og:title" content="Breno Fortunato | Desenvolvedor Full Stack (.NET, TypeScript, AWS)">
+  <meta property="og:description" content="Sistemas financeiros críticos, APIs em .NET e Java/Spring Boot, plataformas SaaS em TypeScript/Cloudflare Edge e engenharia de IA aplicada (RAG, subagentes e MCP).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./script.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden" data-i18n="skipToContent">Pular para o conteúdo principal</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a href="#top" class="brand-wordmark">Breno Fortunato</a>
+
+      <nav class="primary-nav" aria-label="Navegação principal" data-i18n-aria="primaryNav">
+        <ul role="list" class="nav-list">
+          <li><a href="#arquitetura" data-i18n="navArchitecture">Arquitetura</a></li>
+          <li><a href="#experiencia" data-i18n="navExperience">Experiência</a></li>
+          <li><a href="#projetos" data-i18n="navProjects">Projetos</a></li>
+          <li><a href="#competencias" data-i18n="navSkills">Competências</a></li>
+          <li><a href="#contato" data-i18n="navContact">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <div class="segmented-control" role="group" aria-label="Idioma do currículo" data-i18n-aria="langSwitchAria">
+          <input type="radio" name="cv-lang" id="lang-pt" value="pt-BR" checked>
+          <label for="lang-pt">PT</label>
+          <input type="radio" name="cv-lang" id="lang-en" value="en">
+          <label for="lang-en">EN</label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="opening-stage" aria-labelledby="main-content">
+      <div class="stage-backdrop" aria-hidden="true"></div>
+
+      <div class="container opening-content">
+        <div class="opening-statement">
+          <div class="identity-head">
+            <h1 id="main-content" tabindex="-1">Breno Fortunato</h1>
+            <p class="identity-role" data-i18n="heroRole">Desenvolvedor Full Stack (.NET, TypeScript e AWS)</p>
+          </div>
+          <p class="print-contact-bar" aria-label="Contato para impressão">
+            <span>Uberlândia, MG</span>
+            <span aria-hidden="true">·</span>
+            <a href="https://breno-fortunato.dev">breno-fortunato.dev</a>
+            <span aria-hidden="true">·</span>
+            <a href="mailto:brenosilvafortunato@gmail.com">brenosilvafortunato@gmail.com</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://www.linkedin.com/in/breno-fortunato/">linkedin.com/in/breno-fortunato</a>
+            <span aria-hidden="true">·</span>
+            <a href="https://github.com/YatoEbisu">github.com/YatoEbisu</a>
+          </p>
+          <div class="opening-subrow">
+            <div class="opening-bio-col">
+              <p class="opening-thesis" data-i18n="heroThesis">
+                Desenvolvedor desde 2019 atuando em sistemas financeiros críticos de alto volume (Itaú Unibanco e Banco Modal), APIs em .NET, NestJS e Java, interfaces em Angular e Next.js, mensageria com Kafka/SQS, cloud AWS/Cloudflare Edge e engenharia de IA aplicada (RAG, orquestração de subagentes e MCP).
+              </p>
+              <p class="identity-meta">
+                <span>Uberlândia, MG</span>
+                <span aria-hidden="true">·</span>
+                <a href="https://www.linkedin.com/in/breno-fortunato/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <span aria-hidden="true">·</span>
+                <a href="https://github.com/YatoEbisu" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <span aria-hidden="true">·</span>
+                <a href="mailto:brenosilvafortunato@gmail.com">brenosilvafortunato@gmail.com</a>
+              </p>
+            </div>
+            <div class="opening-action">
+              <button type="button" class="primary-cta" id="print-cv-btn" data-i18n="printCv">Salvar currículo em PDF</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="arquitetura" class="architecture-workbench" aria-labelledby="arch-heading">
+          <div class="workbench-top">
+            <h2 id="arch-heading" data-i18n="archTitle">Topologia de sistemas em produção</h2>
+            <p class="workbench-hint" data-i18n="archHint">Selecione uma camada para inspecionar a atuação real</p>
+          </div>
+
+          <div class="topology-canvas">
+            <svg class="topology-lines" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true">
+              <line x1="100" y1="32" x2="900" y2="32" class="conduit-base" />
+              <line x1="100" y1="32" x2="900" y2="32" class="conduit-signal" />
+            </svg>
+
+            <div class="topology-nodes" role="tablist" aria-label="Camadas de arquitetura" data-i18n-aria="archNodesAria">
+              <button type="button" class="arch-node" role="tab" id="tab-frontend" aria-selected="false" aria-controls="arch-inspector" data-layer="frontend">
+                <span class="node-title" data-i18n="nodeFrontendTitle">Interfaces e Design Systems</span>
+                <span class="node-meta">Angular · Next.js · React · Vue</span>
+              </button>
+
+              <button type="button" class="arch-node" role="tab" id="tab-backend" aria-selected="true" aria-controls="arch-inspector" data-layer="backend">
+                <span class="node-title" data-i18n="nodeBackendTitle">APIs e Core</span>
+                <span class="node-meta">.NET · NestJS · Java</span>
+              </button>
+
+              <button type="button" class="arch-node" role="tab" id="tab-messaging" aria-selected="false" aria-controls="arch-inspector" data-layer="messaging">
+                <span class="node-title" data-i18n="nodeMessagingTitle">Eventos e Filas</span>
+                <span class="node-meta">Kafka · SQS · Queues</span>
+              </button>
+
+              <button type="button" class="arch-node" role="tab" id="tab-cloud" aria-selected="false" aria-controls="arch-inspector" data-layer="cloud">
+                <span class="node-title" data-i18n="nodeCloudTitle">Cloud, Edge e IA</span>
+                <span class="node-meta">AWS · Cloudflare · RAG · MCP</span>
+              </button>
+
+              <button type="button" class="arch-node" role="tab" id="tab-obs" aria-selected="false" aria-controls="arch-inspector" data-layer="obs">
+                <span class="node-title" data-i18n="nodeObsTitle">Dados e Observabilidade</span>
+                <span class="node-meta">SQL · Postgres · Datadog</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="architecture-inspector" id="arch-inspector" role="tabpanel" aria-labelledby="tab-backend">
+            <div class="inspector-col">
+              <p class="inspector-label" data-i18n="inspectorScopeLabel">Atuação em produção</p>
+              <p class="inspector-value" id="inspector-scope"></p>
+            </div>
+            <div class="inspector-col">
+              <p class="inspector-label" data-i18n="inspectorContextLabel">Contexto de entrega</p>
+              <p class="inspector-value" id="inspector-context"></p>
+            </div>
+            <div class="inspector-col">
+              <p class="inspector-label" data-i18n="inspectorStackLabel">Tecnologias aplicadas</p>
+              <p class="inspector-value inspector-stack" id="inspector-stack"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="editorial-section">
+      <div class="container section-grid">
+        <div class="section-rail">
+          <h2 data-i18n="sectionExperience">Experiência</h2>
+          <p class="rail-note" data-i18n="experienceNote">2019 até o momento</p>
+        </div>
+
+        <div class="section-body">
+          <ol class="timeline-list" role="list">
+            <li class="timeline-item is-current">
+              <div class="entry-header">
+                <div>
+                  <h3 data-i18n="exp1Title">Desenvolvedor Full Stack (.NET / Angular)</h3>
+                  <p class="entry-org" data-i18n="exp1Org">NTT DATA, alocado no Itaú Unibanco · Uberlândia, MG</p>
+                </div>
+                <p class="entry-period" data-i18n="exp1Period">Jul 2023 a Atual</p>
+              </div>
+              <p class="entry-summary" data-i18n="exp1Summary">
+                Desenvolvimento, modernização e sustentação de sistemas críticos de alto volume e alta concorrência nas comunidades de Cartões e Custódia.
+              </p>
+              <ul class="entry-points">
+                <li data-i18n="exp1Point1">Automações On-Premises e processamento crítico: desenvolvimento de automações, rotinas batch (Control-M), crawlers e integrações Web/Mainframe em .NET e VB.NET para transações financeiras (baixa, estorno e financiamento de veículos), reduzindo expressivamente o trabalho manual.</li>
+                <li data-i18n="exp1Point2">Modernização em AWS Cloud: evolução e sustentação de microsserviços, APIs e fluxos orientados a eventos construídos em Java com Spring Boot, integrados a Angular, Apache Kafka (consumers e producers), AWS SQS/SNS, AWS ECS com Load Balancer e Amazon DynamoDB.</li>
+                <li data-i18n="exp1Point3">Engenharia de dados e serverless: criação e manutenção de AWS Lambdas e AWS Glue Jobs em Python para pipelines de dados, além de consultas e análises em AWS Athena.</li>
+                <li data-i18n="exp1Point4">Observabilidade, performance e CI/CD: gestão de aplicações com alto volume de dados, estratégias de cache, controle de concorrência em SQL Server, monitoramento em tempo real e resolução de incidentes com Datadog, Splunk, Grafana e CloudWatch, além de esteiras CI/CD com GitHub Actions e Docker.</li>
+              </ul>
+            </li>
+
+            <li class="timeline-item">
+              <div class="entry-header">
+                <div>
+                  <h3 data-i18n="exp2Title">Desenvolvedor Full Stack (.NET / Angular / TypeScript)</h3>
+                  <p class="entry-org" data-i18n="exp2Org">Linksis · Patos de Minas, MG</p>
+                </div>
+                <p class="entry-period" data-i18n="exp2Period">Fev 2023 a Jun 2023</p>
+              </div>
+              <p class="entry-summary" data-i18n="exp2Summary">
+                Evolução e sustentação da plataforma agrícola FarmWay e contribuição na concepção arquitetural da nova plataforma SaaS de crédito agrícola (Safrion).
+              </p>
+              <ul class="entry-points">
+                <li data-i18n="exp2Point1">Backend e APIs (.NET): evolução da API FarmWay em Clean Architecture com ASP.NET Core, Entity Framework Core e Dapper para queries complexas em SQL Server, cache customizado em repositórios, soft delete centralizado e integração agronômica (Agriq) cobrindo planejamento de safras, estoque e ordens de serviço.</li>
+                <li data-i18n="exp2Point2">Frontend e DevOps: construção e manutenção de interfaces reativas em Angular com schematics próprios e suporte multilíngue (i18n PT/ES), telemetria via Azure Metrics e entregas contínuas no Azure DevOps.</li>
+                <li data-i18n="exp2Point3">Plataforma de crédito agrícola (Safrion): participação na arquitetura do marketplace transacional conectando produtores rurais, fornecedores e parceiros financeiros, estruturado com NestJS (arquitetura hexagonal), Next.js, React, PostgreSQL, design system compartilhado e infraestrutura AWS (ECS Fargate, Step Functions e Terraform).</li>
+              </ul>
+            </li>
+
+            <li class="timeline-item">
+              <div class="entry-header">
+                <div>
+                  <h3 data-i18n="exp3Title">Desenvolvedor Full Stack (.NET / Vue.js)</h3>
+                  <p class="entry-org" data-i18n="exp3Org">Banco Modal, Squad Tesouraria · Rio de Janeiro, RJ</p>
+                </div>
+                <p class="entry-period" data-i18n="exp3Period">Out 2021 a Jan 2023</p>
+              </div>
+              <p class="entry-summary" data-i18n="exp3Summary">
+                Desenvolvimento e sustentação de sistemas para a Squad de Tesouraria em banco de investimentos, atuando tanto na construção de interfaces web modernas quanto na manutenção de aplicações legadas críticas.
+              </p>
+              <ul class="entry-points">
+                <li data-i18n="exp3Point1">Backend e sistemas financeiros: desenvolvimento e sustentação de serviços e aplicações em .NET e .NET Framework, incluindo sistemas em ASP.NET Web Forms e Windows Forms voltados às rotinas operacionais da Tesouraria.</li>
+                <li data-i18n="exp3Point2">Frontend e mensageria: construção e manutenção de telas web em Vue.js e integração assíncrona de fluxos financeiros com filas no RabbitMQ.</li>
+              </ul>
+            </li>
+
+            <li class="timeline-item">
+              <div class="entry-header">
+                <div>
+                  <h3 data-i18n="exp4Title">Programa de Aceleração em Engenharia de Software</h3>
+                  <p class="entry-org" data-i18n="exp4Org">Vaivoa · Academia de Tecnologia do Banco Modal (modalmais)</p>
+                </div>
+                <p class="entry-period" data-i18n="exp4Period">Jul 2021 a Jun 2022</p>
+              </div>
+              <p class="entry-summary" data-i18n="exp4Summary">
+                Programa intensivo de aceleração de carreira e formação técnica promovido pelo Banco Modal / modalmais, abrangendo desenvolvimento backend e frontend, arquitetura de software, microsserviços, filas/mensageria, SQL e cloud, sendo selecionado entre os destaques da turma para integrar os squads de engenharia do banco.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <div class="entry-header">
+                <div>
+                  <h3 data-i18n="exp5Title">Desenvolvedor .NET Full Stack Júnior</h3>
+                  <p class="entry-org" data-i18n="exp5Org">Interação Tecnologia (Plataforma Apporteira) · Uberlândia, MG</p>
+                </div>
+                <p class="entry-period" data-i18n="exp5Period">Mar 2019 a Jul 2021</p>
+              </div>
+              <p class="entry-summary" data-i18n="exp5Summary">
+                Desenvolvimento, sustentação e evolução da plataforma digital Apporteira (serviços sindicais online, emissão documental e soluções para produtores rurais vinculados à FAEG/SENAR) e projetos de atendimento automatizado.
+              </p>
+              <ul class="entry-points">
+                <li data-i18n="exp5Point1">Web, APIs e sustentação: desenvolvimento de telas, manutenção evolutiva e APIs REST em .NET e Razor Pages, com versionamento e gestão de código no TFS (Team Foundation Server).</li>
+                <li data-i18n="exp5Point2">Integrações bancárias e atendimento: integração via SOAP com o Banco do Brasil para geração e controle de boletos, integração com serviços da FAEG e SENAR na plataforma Apporteira e implementação de chatbots com IA.</li>
+              </ul>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="projetos" class="editorial-section projects-band">
+      <div class="container">
+        <div class="band-header">
+          <h2 data-i18n="sectionProjects">Projetos e sistemas autorais</h2>
+          <p class="rail-note" data-i18n="projectsNote">Produtos e arquiteturas construídos no laboratório independente YE-Labs e em .NET</p>
+        </div>
+
+        <div class="project-showcase-list">
+          <article class="project-showcase">
+            <div class="visual-stage">
+              <div class="visual-toolbar">
+                <fieldset class="segmented-control view-switcher">
+                  <legend class="visually-hidden" data-i18n="hubViewLegend">Alternar tela do ecossistema Auto Catalog e Hub</legend>
+                  <input type="radio" name="hub-view" id="hub-view-cp" value="./assets/hub-control-plane.png" data-caption-key="captionHubCp" checked>
+                  <label for="hub-view-cp" data-i18n="tabHubCp">Control Plane</label>
+                  <input type="radio" name="hub-view" id="hub-view-store" value="./assets/auto-catalog-storefront.png" data-caption-key="captionHubStore">
+                  <label for="hub-view-store" data-i18n="tabHubStore">Vitrine</label>
+                  <input type="radio" name="hub-view" id="hub-view-crm" value="./assets/auto-catalog-crm.png" data-caption-key="captionHubCrm">
+                  <label for="hub-view-crm" data-i18n="tabHubCrm">Funil CRM</label>
+                  <input type="radio" name="hub-view" id="hub-view-arch" value="diagram:hub-arch-diagram" data-caption-key="captionHubArch">
+                  <label for="hub-view-arch" data-i18n="tabArch">Arquitetura</label>
+                </fieldset>
+              </div>
+
+              <button type="button" class="screen-frame" id="hub-screen-btn" data-lightbox-target="hub-preview-img" aria-label="Ampliar captura de tela do Auto Catalog e Control Plane" data-i18n-aria="zoomAria">
+                <img id="hub-preview-img" src="./assets/hub-control-plane.png" alt="Painel real do YE-Labs Hub Control Plane exibindo gestão de catálogos digitais, licenciamento, kill-switch e auditoria" width="1440" height="760" loading="lazy">
+              </button>
+
+              <figure class="blueprint-frame" id="hub-arch-diagram" hidden>
+                <svg class="pipeline-diagram" viewBox="0 0 740 410" role="img" aria-label="Diagrama arquitetural do ecossistema Auto Catalog e YE-Labs Hub Control Plane mostrando licenciamento PULL, kill-switch, webhooks idempotentes Stripe e Asaas e instâncias Edge">
+                  <defs>
+                    <pattern id="hub-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.032)" stroke-width="1"/>
+                    </pattern>
+                    <marker id="arrow-hub" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e89f43"/>
+                    </marker>
+                    <marker id="arrow-hub-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c8799"/>
+                    </marker>
+                  </defs>
+
+                  <rect width="740" height="410" fill="#0b0d12"/>
+                  <rect width="740" height="410" fill="url(#hub-grid)"/>
+
+                  <!-- Billing Webhooks -> Hub -->
+                  <path d="M 206 108 L 274 108" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-hub)"/>
+                  <text x="240" y="96" text-anchor="middle" fill="#98a2b3" font-family="Inter, sans-serif" font-size="10">Webhooks</text>
+
+                  <!-- Hub -> D1 -->
+                  <path d="M 526 108 L 574 108" stroke="#7c8799" stroke-width="1.5" fill="none" marker-end="url(#arrow-hub-muted)" marker-start="url(#arrow-hub-muted)"/>
+
+                  <!-- Hub <-> Edge Storefronts (PULL licensing + Kill-Switch) -->
+                  <path d="M 355 178 L 355 218 L 154 218 L 154 256" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-hub)" marker-start="url(#arrow-hub)"/>
+                  <path d="M 400 178 L 400 256" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-hub)" marker-start="url(#arrow-hub)"/>
+                  <path d="M 445 178 L 445 218 L 610 218 L 610 256" stroke="#7c8799" stroke-width="1.5" stroke-dasharray="4 4" fill="none" marker-end="url(#arrow-hub-muted)"/>
+                  <rect x="288" y="204" width="224" height="24" rx="4" fill="#171412" stroke="rgba(232,159,67,0.4)" stroke-width="1"/>
+                  <text x="400" y="220" text-anchor="middle" fill="#f6be72" font-family="Inter, sans-serif" font-size="11" font-weight="600">Licenciamento PULL + Kill-Switch</text>
+
+                  <!-- Node: Billing Providers -->
+                  <rect x="28" y="48" width="178" height="120" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+                  <text x="44" y="76" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">COBRANÇA</text>
+                  <text x="44" y="100" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Stripe &amp; Asaas</text>
+                  <text x="44" y="124" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Setup + recorrência</text>
+                  <text x="44" y="144" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Idempotência &amp; carência</text>
+
+                  <!-- Node: YE-Labs Hub Control Plane -->
+                  <rect x="278" y="38" width="244" height="140" rx="8" fill="#171412" stroke="#e89f43" stroke-width="1.4"/>
+                  <text x="296" y="66" fill="#f6be72" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">CONTROL PLANE (EDGE)</text>
+                  <text x="296" y="92" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="600">YE-Labs Hub</text>
+                  <text x="296" y="116" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Next.js · CF Workers · BetterAuth</text>
+                  <text x="296" y="136" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">2FA TOTP · RBAC · Trilha de Auditoria</text>
+                  <text x="296" y="156" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Gestão de frota e status de licença</text>
+
+                  <!-- Node: D1 Hub DB -->
+                  <rect x="578" y="48" width="134" height="120" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+                  <text x="594" y="76" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">PERSISTÊNCIA</text>
+                  <text x="594" y="100" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">CF D1</text>
+                  <text x="594" y="124" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Drizzle ORM</text>
+                  <text x="594" y="144" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Audit logs &amp; keys</text>
+
+                  <!-- Bottom Row: Governed Edge Instances -->
+                  <rect x="28" y="260" width="230" height="114" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+                  <text x="44" y="286" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">INSTÂNCIA TENANT A</text>
+                  <text x="44" y="310" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Auto Catalog (Vitrine)</text>
+                  <text x="44" y="332" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Next.js on Cloudflare Pages</text>
+                  <text x="44" y="352" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Busca, comparador &amp; CRM Kanban</text>
+
+                  <rect x="284" y="260" width="212" height="114" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+                  <text x="300" y="286" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">INSTÂNCIA TENANT B</text>
+                  <text x="300" y="310" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Auto Catalog / Admin</text>
+                  <text x="300" y="332" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">D1 isolado por loja</text>
+                  <text x="300" y="352" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Bloqueio automático se suspensa</text>
+
+                  <rect x="522" y="260" width="190" height="114" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+                  <text x="538" y="286" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">OUTROS SERVIÇOS</text>
+                  <text x="538" y="310" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Landing Pages &amp; Lojas</text>
+                  <text x="538" y="332" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Sync de status em tempo real</text>
+                  <text x="538" y="352" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Portal do cliente integrado</text>
+                </svg>
+              </figure>
+              <p class="screen-caption" id="hub-preview-caption" data-i18n="captionHubCp">YE-Labs Hub Control Plane: governança centralizada de instâncias, kill-switch e auditoria.</p>
+            </div>
+
+            <div class="project-copy">
+              <h3 data-i18n="proj1Title">Auto Catalog e Control Plane (YE-Labs Hub)</h3>
+              <p class="project-description" data-i18n="proj1Desc">
+                Ecossistema SaaS em produção na Edge combinando duas aplicações integradas: o Auto Catalog (plataforma de catálogo automotivo com busca avançada, comparador, painel de estoque e CRM Kanban) e o YE-Labs Hub, um Control Plane centralizado que governa o ciclo de vida e o licenciamento PULL de todos os projetos da YE-Labs com kill-switch contra inadimplência, RBAC, 2FA (TOTP), trilha de auditoria e webhooks idempotentes de cobrança (Stripe e Asaas).
+              </p>
+              <p class="project-stack">Next.js · React · Cloudflare Workers, Pages e D1 · Drizzle ORM · BetterAuth (2FA TOTP) · Stripe & Asaas Webhooks · TypeScript</p>
+            </div>
+          </article>
+
+          <article class="project-showcase is-reversed">
+            <div class="visual-stage">
+              <div class="visual-toolbar">
+                <fieldset class="segmented-control view-switcher">
+                  <legend class="visually-hidden" data-i18n="yeleadsViewLegend">Alternar tela do YeLeads CRM</legend>
+                  <input type="radio" name="yeleads-view" id="yeleads-view-dash" value="./assets/yeleads-dashboard.png" data-caption-key="captionYeleadsDash" checked>
+                  <label for="yeleads-view-dash" data-i18n="tabYeleadsDash">Dashboard Executivo</label>
+                  <input type="radio" name="yeleads-view" id="yeleads-view-team" value="./assets/yeleads-leads.png" data-caption-key="captionYeleadsTeam">
+                  <label for="yeleads-view-team" data-i18n="tabYeleadsTeam">Gestão de Leads</label>
+                  <input type="radio" name="yeleads-view" id="yeleads-view-arch" value="diagram:yeleads-arch-diagram" data-caption-key="captionYeleadsArch">
+                  <label for="yeleads-view-arch" data-i18n="tabArch">Arquitetura</label>
+                </fieldset>
+              </div>
+
+              <button type="button" class="screen-frame" id="yeleads-screen-btn" data-lightbox-target="yeleads-preview-img" aria-label="Ampliar captura de tela do YeLeads CRM" data-i18n-aria="zoomAria">
+                <img id="yeleads-preview-img" src="./assets/yeleads-dashboard.png" alt="Interface real do YeLeads CRM exibindo Dashboard Executivo, carteira ativa por vendedor, gargalos operacionais e gestão organizacional" width="1440" height="760" loading="lazy">
+              </button>
+
+              <figure class="blueprint-frame" id="yeleads-arch-diagram" hidden>
+                <svg class="pipeline-diagram" viewBox="0 0 740 410" role="img" aria-label="Diagrama arquitetural do YeLeads CRM Multitenant na Edge com BetterAuth, matriz RBAC, Cloudflare Workers, D1 e webhooks de assinatura por assentos">
+                  <defs>
+                    <pattern id="yl-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.032)" stroke-width="1"/>
+                    </pattern>
+                    <marker id="arrow-yl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e89f43"/>
+                    </marker>
+                    <marker id="arrow-yl-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c8799"/>
+                    </marker>
+                  </defs>
+
+                  <rect width="740" height="410" fill="#0b0d12"/>
+                  <rect width="740" height="410" fill="url(#yl-grid)"/>
+
+                  <!-- Client -> Edge Runtime -->
+                  <path d="M 218 110 L 274 110" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-yl)"/>
+                  <!-- Edge Runtime -> D1 -->
+                  <path d="M 526 110 L 574 110" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-yl)" marker-start="url(#arrow-yl)"/>
+                  <!-- Edge Runtime -> RBAC & Billing -->
+                  <path d="M 355 182 L 355 218 L 194 218 L 194 252" stroke="#7c8799" stroke-width="1.5" fill="none" marker-end="url(#arrow-yl-muted)"/>
+                  <path d="M 445 182 L 445 218 L 546 218 L 546 252" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-yl)" marker-start="url(#arrow-yl)"/>
+
+                  <!-- Node: Web Client -->
+                  <rect x="28" y="48" width="190" height="124" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+                  <text x="44" y="76" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">APP MULTITENANT</text>
+                  <text x="44" y="100" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">UI Kanban &amp; Gestão</text>
+                  <text x="44" y="124" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Dashboard executivo</text>
+                  <text x="44" y="144" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Redistribuição em lote</text>
+
+                  <!-- Node: Edge Runtime -->
+                  <rect x="278" y="38" width="248" height="144" rx="8" fill="#171412" stroke="#e89f43" stroke-width="1.4"/>
+                  <text x="296" y="66" fill="#f6be72" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">EDGE RUNTIME</text>
+                  <text x="296" y="92" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="600">Cloudflare Workers</text>
+                  <text x="296" y="116" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Vite / Next on Edge (vinext)</text>
+                  <text x="296" y="136" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">BetterAuth · Org Context &amp; Sessions</text>
+                  <text x="296" y="156" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Server Actions &amp; API Routes</text>
+
+                  <!-- Node: Cloudflare D1 -->
+                  <rect x="578" y="48" width="134" height="124" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+                  <text x="594" y="76" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">DADOS NA EDGE</text>
+                  <text x="594" y="100" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Cloudflare D1</text>
+                  <text x="594" y="124" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Drizzle ORM</text>
+                  <text x="594" y="144" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Isolamento por Org</text>
+
+                  <!-- Bottom Left: RBAC & QA -->
+                  <rect x="28" y="256" width="320" height="118" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+                  <text x="44" y="284" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">GOVERNANÇA &amp; QUALIDADE</text>
+                  <text x="44" y="308" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Matriz RBAC &amp; Suíte E2E</text>
+                  <text x="44" y="330" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Papéis granulares (Owner, Gestor, Vendedor)</text>
+                  <text x="44" y="350" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Playwright E2E + Vitest em regras de acesso</text>
+
+                  <!-- Bottom Right: Seat-based Billing -->
+                  <rect x="380" y="256" width="332" height="118" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+                  <text x="396" y="284" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">ASSINATURAS &amp; ASSENTOS</text>
+                  <text x="396" y="308" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">Webhooks Asaas &amp; Seat Metering</text>
+                  <text x="396" y="330" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Upgrade/downgrade dinâmico de assentos</text>
+                  <text x="396" y="350" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Reconciliação de faturas &amp; limites de plano</text>
+                </svg>
+              </figure>
+              <p class="screen-caption" id="yeleads-preview-caption" data-i18n="captionYeleadsDash">YeLeads: painel executivo multitenant com métricas por vendedor, RBAC e gestão de assentos.</p>
+            </div>
+
+            <div class="project-copy">
+              <h3 data-i18n="proj2Title">YeLeads: CRM Multitenant na Edge</h3>
+              <p class="project-description" data-i18n="proj2Desc">
+                CRM multitenant desenvolvido sobre Cloudflare Workers e D1 para operação comercial em equipes. Inclui dashboard executivo com métricas de conversão e pontualidade, matriz granular de papéis e permissões (RBAC), redistribuição de leads em lote, controle de assentos atrelado a planos recorrentes e cobertura E2E com Playwright.
+              </p>
+              <p class="project-stack">Vite / Next on Edge · Cloudflare Workers e D1 · Drizzle ORM · BetterAuth · RBAC · Webhooks de Assinatura · Playwright · Vitest</p>
+            </div>
+          </article>
+
+          <article class="project-showcase">
+            <div class="visual-stage">
+              <figure class="blueprint-frame">
+                <svg class="pipeline-diagram" viewBox="0 0 740 430" role="img" aria-label="Diagrama arquitetural real dos três serviços do ecossistema CaptLeads: capt-leads com Inngest e Gemini Vision, capt-leads-queue em Cloudflare Queues com concorrência 1, Evolution API WhatsApp e Chatwoot, capt-leads-dealer em Fastify v5 com debounce e idempotência, compartilhando PostgreSQL 17">
+                  <defs>
+                    <pattern id="bp-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.032)" stroke-width="1"/>
+                    </pattern>
+                    <marker id="arrow-copper" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e89f43"/>
+                    </marker>
+                    <marker id="arrow-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c8799"/>
+                    </marker>
+                  </defs>
+
+                  <rect width="740" height="430" fill="#0b0d12"/>
+                  <rect width="740" height="430" fill="url(#bp-grid)"/>
+
+                  <!-- capt-leads -> capt-leads-queue (/enqueue) -->
+                  <path d="M 332 82 L 404 82" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-copper)"/>
+                  <text x="368" y="72" text-anchor="middle" fill="#f6be72" font-family="Inter, sans-serif" font-size="10">/enqueue</text>
+
+                  <!-- capt-leads-queue -> capt-leads (status callback) -->
+                  <path d="M 404 114 L 332 114" stroke="#7c8799" stroke-width="1.4" stroke-dasharray="4 4" fill="none" marker-end="url(#arrow-muted)"/>
+                  <text x="368" y="130" text-anchor="middle" fill="#98a2b3" font-family="Inter, sans-serif" font-size="9.5">callback status</text>
+
+                  <!-- capt-leads-queue -> Evolution API (sendText) -->
+                  <path d="M 558 152 L 558 188" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-copper)"/>
+                  <text x="615" y="175" text-anchor="middle" fill="#98a2b3" font-family="Inter, sans-serif" font-size="9.5">sendText (conc=1)</text>
+
+                  <!-- Evolution API <-> capt-leads-dealer (webhook messages.upsert + reply) -->
+                  <path d="M 558 268 L 558 298" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-copper)" marker-start="url(#arrow-copper)"/>
+                  <text x="632" y="287" text-anchor="middle" fill="#f6be72" font-family="Inter, sans-serif" font-size="9.5">webhook + reply</text>
+
+                  <!-- capt-leads -> PostgreSQL (read/write public) -->
+                  <path d="M 160 170 L 160 298" stroke="#7c8799" stroke-width="1.5" fill="none" marker-end="url(#arrow-muted)" marker-start="url(#arrow-muted)"/>
+                  <text x="95" y="238" text-anchor="middle" fill="#98a2b3" font-family="Inter, sans-serif" font-size="9.5">public schema</text>
+
+                  <!-- capt-leads-dealer <-> PostgreSQL (shared DB: public + dealer schema) -->
+                  <path d="M 332 354 L 404 354" stroke="#7c8799" stroke-width="1.5" fill="none" marker-end="url(#arrow-muted)" marker-start="url(#arrow-muted)"/>
+                  <text x="368" y="344" text-anchor="middle" fill="#98a2b3" font-family="Inter, sans-serif" font-size="9.5">shared DB</text>
+
+                  <!-- capt-leads -> capt-leads-dealer (1:1 prospect trigger) -->
+                  <path d="M 278 170 L 278 228 L 404 320" stroke="rgba(232,159,67,0.5)" stroke-width="1.3" stroke-dasharray="4 4" fill="none" marker-end="url(#arrow-copper)"/>
+                  <text x="330" y="220" text-anchor="middle" fill="#98a2b3" font-family="Inter, sans-serif" font-size="9.5">1:1 prospect</text>
+
+                  <!-- Service 1: capt-leads -->
+                  <rect x="28" y="32" width="300" height="134" rx="8" fill="#171412" stroke="#e89f43" stroke-width="1.4"/>
+                  <text x="44" y="56" fill="#f6be72" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">1 · CONTROL PLANE &amp; AUDITORIA</text>
+                  <text x="44" y="80" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15.5" font-weight="600">capt-leads (Next.js + Inngest)</text>
+                  <text x="44" y="102" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Descoberta multi-provedor + SSRF guard</text>
+                  <text x="44" y="122" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Workflow durável (6 steps) + Gemini Vision</text>
+                  <text x="44" y="142" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Secrets AES-256-GCM · Reconciliação</text>
+
+                  <!-- Service 2: capt-leads-queue -->
+                  <rect x="408" y="32" width="304" height="118" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                  <text x="424" y="56" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">2 · RATE-SHAPING &amp; FILA EDGE</text>
+                  <text x="424" y="80" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15.5" font-weight="600">capt-leads-queue (CF Queues)</text>
+                  <text x="424" y="102" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Delay progressivo + jitter por instância</text>
+                  <text x="424" y="122" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">batch=1 · concurrency=1 · 3 retries</text>
+
+                  <!-- Gateway: Evolution API + WhatsApp + Chatwoot -->
+                  <rect x="408" y="192" width="304" height="72" rx="8" fill="#141821" stroke="rgba(232,159,67,0.45)" stroke-width="1"/>
+                  <text x="424" y="216" fill="#f6be72" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">GATEWAY MENSAGERIA &amp; TRANSPORTE</text>
+                  <text x="424" y="240" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="14.5" font-weight="600">Evolution API (WhatsApp) + Chatwoot</text>
+
+                  <!-- Service 3: capt-leads-dealer -->
+                  <rect x="408" y="302" width="304" height="102" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                  <text x="424" y="324" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">3 · AGENTE CONVERSACIONAL 1:1</text>
+                  <text x="424" y="347" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">capt-leads-dealer (Fastify + Gemini)</text>
+                  <text x="424" y="368" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Idempotência · Debounce 5s · Áudio OGG/Opus</text>
+                  <text x="424" y="388" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Guardrails determinísticos · Auto-pause humano</text>
+
+                  <!-- Shared DB: PostgreSQL 17 -->
+                  <rect x="28" y="302" width="300" height="102" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                  <text x="44" y="324" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">ESTADO COMPARTILHADO</text>
+                  <text x="44" y="347" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">PostgreSQL 17 + Drizzle ORM</text>
+                  <text x="44" y="368" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">public: leads, audits (bytea), dispatches</text>
+                  <text x="44" y="388" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">dealer: state machine &amp; histórico de mensagens</text>
+                </svg>
+              </figure>
+              <p class="screen-caption" data-i18n="captionCaptleads">Arquitetura real dos 3 serviços do CaptLeads: control plane + Inngest, fila Edge sequencial, gateway WhatsApp/Chatwoot e agente stateful 1:1.</p>
+            </div>
+
+            <div class="project-copy">
+              <h3 data-i18n="proj3Title">CaptLeads: Ecossistema Distribuído em 3 Serviços + IA Multimodal</h3>
+              <p class="project-description" data-i18n="proj3Desc">
+                Sistema distribuído composto por três serviços integrados: capt-leads (Next.js + PostgreSQL + Inngest com workflows duráveis de 6 etapas, auditoria visual via Gemini Vision, proteção SSRF hop-a-hop e tokens criptografados em AES-256-GCM), capt-leads-queue (Cloudflare Worker + Queues com delay progressivo, concorrência 1 para rate-shaping na Evolution API e webhook de reconciliação timing-safe) e capt-leads-dealer (Fastify v5 stateful no WhatsApp com cache de idempotência, debounce de 5s, compreensão de áudio OGG/Opus via Gemini, guardrails determinísticos e handover automático para humanos no Chatwoot).
+              </p>
+              <p class="project-stack">Next.js · Inngest · Cloudflare Queues · Fastify v5 · Evolution API (WhatsApp) · Chatwoot · PostgreSQL 17 · Drizzle · Gemini Vision & Audio · AES-256-GCM</p>
+            </div>
+          </article>
+
+          <article class="project-showcase is-reversed">
+            <div class="visual-stage">
+              <figure class="blueprint-frame">
+                <svg class="pipeline-diagram" viewBox="0 0 740 430" role="img" aria-label="Diagrama arquitetural do Agente Atlas: hook guardrail PreToolUse, roteamento por domínio atlas route, RAG lexical local em SQLite FTS5/BM25 sem dependências externas, índice estático de código pub/sub Kafka/SQS/Feign, checagem de frescor contra Git HEAD e orquestração de subagentes">
+                  <defs>
+                    <pattern id="atlas-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.032)" stroke-width="1"/>
+                    </pattern>
+                    <marker id="arrow-atlas" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e89f43"/>
+                    </marker>
+                    <marker id="arrow-atlas-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c8799"/>
+                    </marker>
+                  </defs>
+
+                  <rect width="740" height="430" fill="#0b0d12"/>
+                  <rect width="740" height="430" fill="url(#atlas-grid)"/>
+
+                  <!-- Guardrail -> Route -->
+                  <path d="M 332 76 L 404 76" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-atlas)"/>
+                  <text x="368" y="66" text-anchor="middle" fill="#f6be72" font-family="Inter, sans-serif" font-size="9.5">escopo OK</text>
+
+                  <!-- Route -> Knowledge & Code Index -->
+                  <path d="M 558 122 L 558 164" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-atlas)"/>
+                  <path d="M 480 122 L 480 144 L 180 144 L 180 164" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-atlas)"/>
+
+                  <!-- Knowledge <-> Code Index -->
+                  <path d="M 332 222 L 404 222" stroke="#7c8799" stroke-width="1.4" stroke-dasharray="4 4" fill="none" marker-end="url(#arrow-atlas-muted)" marker-start="url(#arrow-atlas-muted)"/>
+                  <text x="368" y="212" text-anchor="middle" fill="#98a2b3" font-family="Inter, sans-serif" font-size="9.5">evidência</text>
+
+                  <!-- Knowledge -> Freshness & Graph -->
+                  <path d="M 180 282 L 180 314" stroke="#7c8799" stroke-width="1.5" fill="none" marker-end="url(#arrow-atlas-muted)" marker-start="url(#arrow-atlas-muted)"/>
+
+                  <!-- Code Index -> Subagents & Skills -->
+                  <path d="M 558 282 L 558 314" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-atlas)"/>
+
+                  <!-- Feedback loop: Subagents -> Knowledge (confirmed facts) -->
+                  <path d="M 404 360 L 332 360" stroke="#7c8799" stroke-width="1.4" stroke-dasharray="4 4" fill="none" marker-end="url(#arrow-atlas-muted)"/>
+                  <text x="368" y="350" text-anchor="middle" fill="#98a2b3" font-family="Inter, sans-serif" font-size="9.5">fatos / eval</text>
+
+                  <!-- Top Left: PreToolUse Guardrail -->
+                  <rect x="28" y="30" width="300" height="92" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                  <text x="44" y="53" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">GUARDRAIL (PreToolUse HOOK)</text>
+                  <text x="44" y="76" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">atlas_scope_guard.py</text>
+                  <text x="44" y="98" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Bloqueia varredura global · confirma escopo</text>
+
+                  <!-- Top Right: Domain Router -->
+                  <rect x="408" y="30" width="304" height="92" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                  <text x="424" y="53" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">ROTEAMENTO POR DOMÍNIO</text>
+                  <text x="424" y="76" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">atlas route</text>
+                  <text x="424" y="98" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Identifica repo dono · isola contexto da busca</text>
+
+                  <!-- Mid Left: Lexical RAG -->
+                  <rect x="28" y="168" width="300" height="110" rx="8" fill="#171412" stroke="#e89f43" stroke-width="1.4"/>
+                  <text x="44" y="191" fill="#f6be72" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">RAG LEXICAL LOCAL (ZERO DEPS)</text>
+                  <text x="44" y="215" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">knowledge.sqlite3 (FTS5 / BM25)</text>
+                  <text x="44" y="237" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Python stdlib · Markdown chunks &lt;= 1800 chars</text>
+                  <text x="44" y="257" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Reindexação incremental via hash SHA-256</text>
+
+                  <!-- Mid Right: Static Code Index -->
+                  <rect x="408" y="168" width="304" height="110" rx="8" fill="#171412" stroke="#e89f43" stroke-width="1.4"/>
+                  <text x="424" y="191" fill="#f6be72" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">ÍNDICE ESTÁTICO (SEM COMPILAR)</text>
+                  <text x="424" y="215" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="15" font-weight="600">code-index.sqlite3 (Pub/Sub)</text>
+                  <text x="424" y="237" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">@KafkaListener · @SqsListener · @FeignClient</text>
+                  <text x="424" y="257" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Top-1 em 10/12 · saída ~8x menor que grep</text>
+
+                  <!-- Bottom Left: Freshness & Validation -->
+                  <rect x="28" y="318" width="300" height="86" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                  <text x="44" y="340" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">CONFIABILIDADE &amp; DRIFT</text>
+                  <text x="44" y="363" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="14.5" font-weight="600">atlas fresh · graph · golden eval</text>
+                  <text x="44" y="384" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">Checa docs vs Git HEAD + testes de regressão</text>
+
+                  <!-- Bottom Right: Skills & Subagents -->
+                  <rect x="408" y="318" width="304" height="86" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                  <text x="424" y="340" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">EXECUÇÃO MULTI-AGENTE</text>
+                  <text x="424" y="363" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="14.5" font-weight="600">Skills &amp; Orquestrador de Subagentes</text>
+                  <text x="424" y="384" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11.5">SDD specs · captura de decisões · OAuth2 HTTP</text>
+                </svg>
+              </figure>
+              <p class="screen-caption" data-i18n="captionAtlas">Arquitetura local do Atlas: guardrail PreToolUse, roteamento de domínio, RAG lexical FTS5/BM25, índice estático pub/sub e orquestração de subagentes.</p>
+            </div>
+
+            <div class="project-copy">
+              <h3 data-i18n="proj4Title">Atlas: Agente de Engenharia com RAG Local e Índice de Código</h3>
+              <p class="project-description" data-i18n="proj4Desc">
+                Criado para acelerar o trabalho diário de engenharia em um ecossistema bancário de pós-venda de grande porte, onde varrer dezenas de repositórios a cada dúvida desperdiça contexto e tempo. Construído 100% local com zero dependências externas (Python stdlib e SQLite FTS5/BM25 com reindexação SHA-256) por requisitos de segurança corporativa e precisão em identificadores exatos. Traz roteamento por domínio, índice estático de código sem compilação que mapeia endpoints, @KafkaListener, @SqsListener e @FeignClient entre repositórios (top-1 em 10/12 consultas e saída ~8x menor que grep), detecção de defasagem contra o HEAD do Git, hook guardrail PreToolUse e skills com orquestração de subagentes.
+              </p>
+              <p class="project-stack">Python (stdlib) · SQLite FTS5 / BM25 · Índice Estático Pub/Sub (Kafka/SQS/Feign) · Hook PreToolUse · Git Freshness · Orquestração de Subagentes · Golden Eval</p>
+            </div>
+          </article>
+
+          <article class="project-showcase">
+            <div class="visual-stage">
+              <figure class="blueprint-frame">
+                <svg class="pipeline-diagram" viewBox="0 0 740 450" role="img" aria-label="Diagrama arquitetural do Orquestrador Autônomo de SDLC e Code Review: agendador cron com gates determinísticos de custo zero, orquestrador central, ledger serial e executions.db, CLI determinística sobre GitHub GraphQL Projects V2, time multi-agente em git worktree isolado, GitHub Actions e alertas via Telegram">
+                  <defs>
+                    <pattern id="sdlc-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.032)" stroke-width="1"/>
+                    </pattern>
+                    <marker id="arrow-sdlc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#e89f43"/>
+                    </marker>
+                    <marker id="arrow-sdlc-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M 0 1 L 10 5 L 0 9 z" fill="#7c8799"/>
+                    </marker>
+                  </defs>
+
+                  <rect width="740" height="450" fill="#0b0d12"/>
+                  <rect width="740" height="450" fill="url(#sdlc-grid)"/>
+
+                  <!-- Scheduler -> Orchestrator -->
+                  <path d="M 370 96 L 370 128" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-sdlc)"/>
+                  <text x="438" y="116" text-anchor="middle" fill="#f6be72" font-family="Inter, sans-serif" font-size="9.5">gates (0 tokens se idle)</text>
+
+                  <!-- Orchestrator -> 3 middle modules -->
+                  <path d="M 134 206 L 134 236" stroke="#7c8799" stroke-width="1.5" fill="none" marker-end="url(#arrow-sdlc-muted)" marker-start="url(#arrow-sdlc-muted)"/>
+                  <path d="M 370 206 L 370 236" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-sdlc)"/>
+                  <path d="M 604 206 L 604 236" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-sdlc)"/>
+
+                  <!-- Middle modules -> Bottom layer -->
+                  <path d="M 134 328 L 134 358" stroke="#7c8799" stroke-width="1.5" fill="none" marker-end="url(#arrow-sdlc-muted)"/>
+                  <path d="M 370 328 L 370 358" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-sdlc)"/>
+                  <path d="M 604 328 L 604 358" stroke="#e89f43" stroke-width="1.8" fill="none" marker-end="url(#arrow-sdlc)"/>
+
+                  <!-- Tier 1: Scheduler -->
+                  <rect x="28" y="24" width="684" height="70" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                  <text x="46" y="47" fill="#e89f43" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">SCHEDULER (POLLING HORÁRIO · JOBS AGENTE E NO_AGENT)</text>
+                  <text x="46" y="72" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600">Issue Cycle · PR Code Reviewer · Fix &amp; Conflict Loop · PR Retarget · Daily Briefing</text>
+
+                  <!-- Tier 2: Orchestrator Core -->
+                  <rect x="28" y="132" width="684" height="72" rx="8" fill="#171412" stroke="#e89f43" stroke-width="1.4"/>
+                  <text x="46" y="155" fill="#f6be72" font-family="Inter, sans-serif" font-size="10.5" font-weight="600">ORQUESTRADOR AUTÔNOMO (HERMES + ANTIGRAVITY CLI)</text>
+                  <text x="46" y="179" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="13.2" font-weight="600">Gates pré-execução · Auditoria de Spec · Parecer de Review · Escalada Humana em Ambiguidade</text>
+
+                  <!-- Tier 3 Left: State & Ledger -->
+                  <rect x="28" y="240" width="212" height="86" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                  <text x="42" y="262" fill="#e89f43" font-family="Inter, sans-serif" font-size="10" font-weight="600">ESTADO &amp; LEDGER</text>
+                  <text x="42" y="283" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600">Ledger + SQLite</text>
+                  <text x="42" y="302" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11">Claim serial · max 3 retries</text>
+                  <text x="42" y="317" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11">Prova real: executions.db</text>
+
+                  <!-- Tier 3 Center: Deterministic Helper -->
+                  <rect x="260" y="240" width="220" height="86" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                  <text x="274" y="262" fill="#e89f43" font-family="Inter, sans-serif" font-size="10" font-weight="600">CLI DETERMINÍSTICA</text>
+                  <text x="274" y="283" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600">26 Comandos Python</text>
+                  <text x="274" y="302" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11">GraphQL Projects V2 + gh CLI</text>
+                  <text x="274" y="317" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11">link-pr → move → review</text>
+
+                  <!-- Tier 3 Right: Multi-Agent Pipeline -->
+                  <rect x="500" y="240" width="212" height="86" rx="8" fill="#12161f" stroke="rgba(255,255,255,0.16)" stroke-width="1"/>
+                  <text x="514" y="262" fill="#e89f43" font-family="Inter, sans-serif" font-size="10" font-weight="600">TIME MULTI-AGENTE</text>
+                  <text x="514" y="283" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600">Worktree Isolado</text>
+                  <text x="514" y="302" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11">analyst → developer → reviewer</text>
+                  <text x="514" y="317" fill="#98a2b3" font-family="Inter, sans-serif" font-size="11">Nunca toca working copy local</text>
+
+                  <!-- Tier 4 Left: Telegram -->
+                  <rect x="28" y="362" width="212" height="66" rx="8" fill="#141821" stroke="rgba(232,159,67,0.4)" stroke-width="1"/>
+                  <text x="42" y="385" fill="#f6be72" font-family="Inter, sans-serif" font-size="10" font-weight="600">ALERTAS &amp; AUDITORIA</text>
+                  <text x="42" y="407" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600">Telegram + Delivery Log</text>
+
+                  <!-- Tier 4 Right: GitHub + Guardrails -->
+                  <rect x="260" y="362" width="452" height="66" rx="8" fill="#141821" stroke="rgba(232,159,67,0.4)" stroke-width="1"/>
+                  <text x="276" y="385" fill="#f6be72" font-family="Inter, sans-serif" font-size="10" font-weight="600">GITHUB PROJECTS V2 · REPO · CI GUARDRAILS</text>
+                  <text x="276" y="407" fill="#f4f5f7" font-family="Space Grotesk, sans-serif" font-size="14" font-weight="600">PRs sempre base dev · Zero force-push · Bloqueio de .env / secrets</text>
+                </svg>
+              </figure>
+              <p class="screen-caption" data-i18n="captionSdlc">Orquestrador autônomo de SDLC: gates 0-token, ledger serial, CLI determinística sobre GitHub Projects V2 e execução multi-agente em worktree isolado.</p>
+            </div>
+
+            <div class="project-copy">
+              <h3 data-i18n="projSdlcTitle">Orquestrador Autônomo de Issues e Code Review (GitHub SDLC)</h3>
+              <p class="project-description" data-i18n="projSdlcDesc">
+                Sistema pessoal de automação de engenharia que orquestra o ciclo completo de issues, Pull Requests e code reviews no GitHub Projects V2 combinando Hermes Agent e Antigravity CLI. Utiliza gates determinísticos de custo zero (o agente só acorda quando há trabalho real), jobs puros no_agent com prova de entrega auditada em SQLite (executions.db), serialização via ledger persistente e ponte CLI Python (26 comandos sobre GraphQL e gh CLI). A implementação é delegada a subagentes especializados (issue-analyst, code-developer e code-reviewer) sempre em git worktree isolado, sob guardrails rígidos de branch/CI e escalada humana via Telegram em regras de negócio ambíguas.
+              </p>
+              <p class="project-stack">Python · Hermes Agent · Antigravity CLI · GitHub GraphQL Projects V2 · Git Worktrees · SQLite (executions.db) · Subagents · Telegram API</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="featured-strip">
+          <article class="secondary-project">
+            <div class="secondary-project-head">
+              <h3 data-i18n="proj5Title">MotorHub: API SaaS Multitenant (.NET 8)</h3>
+              <p class="project-stack">.NET 8 · Clean Architecture · Multi-tenancy · EF Core · JWT · Stripe · Serilog · Swagger</p>
+            </div>
+            <p class="project-description" data-i18n="proj5Desc">
+              API backend em .NET 8 estruturada em Clean Architecture (Domain, Application, Infrastructure e API) para gestão de estoque automotivo e captação de leads, com isolamento de tenants por subdomínio, autenticação JWT, assinaturas recorrentes via Stripe, tratamento global de exceções e observabilidade com Serilog.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="competencias" class="editorial-section">
+      <div class="container section-grid">
+        <div class="section-rail">
+          <h2 data-i18n="sectionSkills">Competências</h2>
+          <p class="rail-note" data-i18n="skillsNote">Stack técnica e engenharia</p>
+        </div>
+
+        <div class="section-body">
+          <dl class="skills-grid">
+            <div class="skill-group">
+              <dt data-i18n="skillBackend">Backend e Arquitetura</dt>
+              <dd>C# · .NET · .NET Framework · ASP.NET Core · VB.NET · Java (Spring Boot) · NestJS · Node.js · Fastify · Python · Clean & Hexagonal Architecture · APIs REST & SOAP · EF Core · Dapper · TypeORM · Drizzle ORM · Multi-tenancy · Stripe & Asaas</dd>
+            </div>
+            <div class="skill-group">
+              <dt data-i18n="skillFrontend">Frontend e Design Systems</dt>
+              <dd>Angular · Next.js · React · Vue.js · TypeScript · JavaScript · Tailwind CSS · Design Systems · Razor Pages · Web Forms · HTML5 · CSS3</dd>
+            </div>
+            <div class="skill-group">
+              <dt data-i18n="skillCloud">Cloud, Edge, Mensageria e Dados</dt>
+              <dd>AWS (ECS Fargate, Lambda, SQS/SNS, Glue Jobs, Athena, DynamoDB, Step Functions, Aurora, CloudWatch) · Cloudflare (Workers, Pages, D1, Queues) · Azure DevOps · Terraform · Apache Kafka · RabbitMQ · SQL Server · PostgreSQL · MySQL · Redis</dd>
+            </div>
+            <div class="skill-group">
+              <dt data-i18n="skillOps">IA Aplicada, Observabilidade, QA e Segurança</dt>
+              <dd>RAG Lexical (SQLite FTS5/BM25) e Vetorial · Orquestração de Subagentes · Hooks Guardrail (PreToolUse) · MCP (Model Context Protocol) · Context Engineering · Google Gemini (Multimodal) · Datadog · Splunk · Grafana · Docker · GitHub Actions · CI/CD · Control-M · Playwright · Vitest · xUnit · BetterAuth (2FA & RBAC)</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato" class="editorial-section closing-band">
+      <div class="container closing-grid">
+        <div class="closing-education">
+          <h2 data-i18n="sectionEducation">Formação e Idiomas</h2>
+
+          <div class="education-block">
+            <h3 data-i18n="eduTitle">Tecnólogo em Análise e Desenvolvimento de Sistemas</h3>
+            <p class="entry-org" data-i18n="eduOrg">Centro Universitário Una · Uberlândia, MG</p>
+            <p class="entry-period" data-i18n="eduPeriod">Fev 2019 a Dez 2021 · Concluído</p>
+          </div>
+
+          <dl class="languages-list">
+            <div class="language-row">
+              <dt data-i18n="langPtName">Português</dt>
+              <dd data-i18n="langPtLevel">Nativo / Fluente</dd>
+            </div>
+            <div class="language-row">
+              <dt data-i18n="langEnName">Inglês</dt>
+              <dd data-i18n="langEnLevel">Básico (leitura técnica)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="closing-contact">
+          <h2 data-i18n="sectionContact">Contato direto</h2>
+          <p class="closing-note" data-i18n="contactNote">
+            Aberto a oportunidades em engenharia de software sênior, sistemas distribuídos (.NET, TypeScript e AWS) e arquitetura full stack.
+          </p>
+
+          <dl class="contact-details">
+            <div class="contact-item">
+              <dt data-i18n="labelLocation">Localização</dt>
+              <dd>Uberlândia, MG, Brasil</dd>
+            </div>
+            <div class="contact-item">
+              <dt>E-mail</dt>
+              <dd class="email-cell">
+                <a href="mailto:brenosilvafortunato@gmail.com">brenosilvafortunato@gmail.com</a>
+                <button type="button" class="inline-action" id="copy-email-btn" data-i18n="copyEmail">Copiar</button>
+              </dd>
+            </div>
+            <div class="contact-item">
+              <dt data-i18n="labelProfiles">Perfis</dt>
+              <dd class="profile-links">
+                <a href="https://www.linkedin.com/in/breno-fortunato/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <span aria-hidden="true">/</span>
+                <a href="https://github.com/YatoEbisu" target="_blank" rel="noopener noreferrer">GitHub</a>
+              </dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footerNote">Breno Fortunato · Uberlândia, MG · 2026</p>
+      <p class="footer-links">
+        <a href="https://www.linkedin.com/in/breno-fortunato/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <span aria-hidden="true">/</span>
+        <a href="https://github.com/YatoEbisu" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <span aria-hidden="true">/</span>
+        <a href="mailto:brenosilvafortunato@gmail.com">E-mail</a>
+      </p>
+    </div>
+  </footer>
+
+  <dialog id="image-lightbox" class="image-lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-inner">
+      <div class="lightbox-bar">
+        <p id="lightbox-caption" class="lightbox-caption"></p>
+        <button type="button" class="lightbox-close" id="lightbox-close-btn" data-i18n="closePreview">Fechar</button>
+      </div>
+      <img id="lightbox-img" src="" alt="">
+    </div>
+  </dialog>
+
+  <div class="visually-hidden" role="status" aria-live="polite" id="live-announcer"></div>
+</body>
+</html>
