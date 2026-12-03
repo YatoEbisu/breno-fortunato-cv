@@ -418,16 +418,16 @@ archNodes.forEach((node, index) => {
 });
 
 /* Real Project Screenshot & Architecture Diagram Switchers */
-function bindViewSwitcher(radioName, screenBtnId, imgId, diagramId, captionId) {
+function bindViewSwitcher(radioName, screenBtnId, diagramId, captionId) {
   const screenBtn = document.getElementById(screenBtnId);
-  const img = document.getElementById(imgId);
+  const shots = screenBtn ? Array.from(screenBtn.querySelectorAll(".screen-shot")) : [];
   const diagram = document.getElementById(diagramId);
   const caption = document.getElementById(captionId);
   const radios = document.querySelectorAll(`input[name="${radioName}"]`);
 
   function syncActiveView() {
     const checked = document.querySelector(`input[name="${radioName}"]:checked`);
-    if (!checked || !screenBtn || !img || !caption) return;
+    if (!checked || !screenBtn || !caption) return;
 
     const isDiagram = checked.value.startsWith("diagram:");
     if (isDiagram) {
@@ -436,7 +436,9 @@ function bindViewSwitcher(radioName, screenBtnId, imgId, diagramId, captionId) {
     } else {
       screenBtn.hidden = false;
       if (diagram) diagram.hidden = true;
-      img.src = checked.value;
+      shots.forEach((shot) => {
+        shot.classList.toggle("is-active", shot.dataset.viewSrc === checked.value);
+      });
     }
 
     const captionKey = checked.getAttribute("data-caption-key");
@@ -445,9 +447,6 @@ function bindViewSwitcher(radioName, screenBtnId, imgId, diagramId, captionId) {
       const dict = translations[currentLang] ?? translations["pt-BR"];
       if (typeof dict[captionKey] === "string") {
         caption.textContent = dict[captionKey];
-        if (!isDiagram) {
-          img.alt = dict[captionKey];
-        }
       }
     }
   }
@@ -462,17 +461,43 @@ function bindViewSwitcher(radioName, screenBtnId, imgId, diagramId, captionId) {
 const syncHubView = bindViewSwitcher(
   "hub-view",
   "hub-screen-btn",
-  "hub-preview-img",
   "hub-arch-diagram",
   "hub-preview-caption"
 );
 const syncYeleadsView = bindViewSwitcher(
   "yeleads-view",
   "yeleads-screen-btn",
-  "yeleads-preview-img",
   "yeleads-arch-diagram",
   "yeleads-preview-caption"
 );
+
+/* Pre-decode project tab screenshots once the Projects band nears the viewport */
+const projectsSection = document.getElementById("projetos");
+const projectShots = Array.from(document.querySelectorAll(".screen-shot"));
+
+function warmProjectScreenshots() {
+  projectShots.forEach((shot) => {
+    shot.loading = "eager";
+    if (typeof shot.decode === "function") {
+      shot.decode().catch(() => {});
+    }
+  });
+}
+
+if (projectsSection && projectShots.length > 0 && "IntersectionObserver" in window) {
+  const preloadObserver = new IntersectionObserver(
+    (entries) => {
+      if (entries.some((entry) => entry.isIntersecting)) {
+        warmProjectScreenshots();
+        preloadObserver.disconnect();
+      }
+    },
+    { rootMargin: "600px 0px" }
+  );
+  preloadObserver.observe(projectsSection);
+} else {
+  warmProjectScreenshots();
+}
 
 /* Native Dialog Lightbox for full-resolution UI & SVG diagram inspection */
 const lightbox = document.getElementById("image-lightbox");
@@ -505,7 +530,11 @@ function openSvgLightbox(svgEl, captionText) {
 document.querySelectorAll("[data-lightbox-target]").forEach((trigger) => {
   trigger.addEventListener("click", () => {
     const targetId = trigger.getAttribute("data-lightbox-target");
-    const sourceImg = targetId ? document.getElementById(targetId) : null;
+    const targetEl = targetId ? document.getElementById(targetId) : null;
+    const sourceImg =
+      targetEl instanceof HTMLImageElement
+        ? targetEl
+        : (targetEl?.querySelector(".screen-shot.is-active") ?? targetEl?.querySelector("img"));
     if (!sourceImg) return;
     const visualStage = trigger.closest(".visual-stage");
     const captionEl = visualStage?.querySelector(".screen-caption");
@@ -537,7 +566,9 @@ document.querySelectorAll(".blueprint-frame").forEach((frame) => {
     zoomBtn.textContent = (translations[currentLang] ?? translations["pt-BR"]).zoomDiagram;
     zoomBtn.addEventListener("click", () => {
       const activeFrame = visualStage?.querySelector(".blueprint-frame:not([hidden])");
-      const activeImg = visualStage?.querySelector(".screen-frame:not([hidden]) img");
+      const activeImg =
+        visualStage?.querySelector(".screen-frame:not([hidden]) .screen-shot.is-active") ??
+        visualStage?.querySelector(".screen-frame:not([hidden]) img");
       if (activeFrame) {
         openSvgLightbox(activeFrame.querySelector("svg"), captionEl.textContent ?? "");
       } else if (activeImg) {
@@ -576,6 +607,13 @@ function applyLanguage(lang) {
     const key = el.getAttribute("data-i18n-aria");
     if (key && typeof dict[key] === "string") {
       el.setAttribute("aria-label", dict[key]);
+    }
+  });
+
+  projectShots.forEach((shot) => {
+    const key = shot.getAttribute("data-caption-key");
+    if (key && typeof dict[key] === "string") {
+      shot.alt = dict[key];
     }
   });
 
