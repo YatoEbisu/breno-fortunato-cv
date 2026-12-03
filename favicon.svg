@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">Breno Fortunato</title>
+  <rect x="0" y="0" width="256" height="256" rx="56" fill="#08090c"/>
+  <rect x="4" y="4" width="248" height="248" rx="52" fill="none" stroke="#1f2633" stroke-width="4"/>
+  <g transform="translate(23 23) scale(0.82)">
+    <path fill="#f4f5f7" fill-rule="evenodd" d="M20 40 H76 A46 46 0 0 1 103.41 122.94 A50 50 0 0 1 78 216 H20 Z M48 64 H74 A22 22 0 0 1 74 108 H48 Z M48 132 H72 A30 30 0 0 1 72 192 H48 Z"/>
+    <path fill="#e89f43" d="M152 40 H236 V66 H180 V108 H226 V134 H180 V216 H152 Z"/>
+  </g>
+</svg>
