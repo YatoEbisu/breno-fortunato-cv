@@ -10,7 +10,7 @@ const architectureLayers = {
     backend: {
       scope: "Sistemas financeiros críticos, APIs RESTful em Clean e Hexagonal Architecture, rotinas batch (Control-M) e plataformas SaaS multitenant.",
       context: "Cartões e Custódia (Itaú Unibanco), FarmWay e Safrion (Linksis), Banco Modal, Hub e MotorHub.",
-      stack: "C# · .NET 8 · ASP.NET Core · VB.NET · Java · Spring Boot · Node.js · Fastify · SQL Server · EF Core · Dapper · Drizzle",
+      stack: "C# · .NET 8 · ASP.NET Core · VB.NET · Java · Spring Boot · Node.js · Fastify · EF Core · Dapper · Drizzle",
     },
     messaging: {
       scope: "Arquitetura orientada a eventos, processamento assíncrono de alta concorrência e filas com rate limiting e controle de backpressure.",
@@ -37,7 +37,7 @@ const architectureLayers = {
     backend: {
       scope: "Critical financial systems, Clean and Hexagonal Architecture APIs, Control-M batch jobs, and multi-tenant SaaS platforms.",
       context: "Cards & Custody (Itaú Unibanco), FarmWay & Safrion (Linksis), Banco Modal, Hub, and MotorHub.",
-      stack: "C# · .NET 8 · ASP.NET Core · VB.NET · Java · Spring Boot · Node.js · Fastify · SQL Server · EF Core · Dapper · Drizzle",
+      stack: "C# · .NET 8 · ASP.NET Core · VB.NET · Java · Spring Boot · Node.js · Fastify · EF Core · Dapper · Drizzle",
     },
     messaging: {
       scope: "Event-driven architecture, high-concurrency asynchronous processing, and rate-limited queues with backpressure control.",
