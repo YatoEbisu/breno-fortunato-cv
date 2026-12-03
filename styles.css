@@ -664,6 +664,8 @@
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
+    min-inline-size: 0;
+    max-inline-size: 100%;
   }
 
   .visual-toolbar {
@@ -710,15 +712,34 @@
 
   .blueprint-frame {
     border-radius: var(--radius-md);
-    overflow: hidden;
+    inline-size: 100%;
+    max-inline-size: 100%;
+    min-inline-size: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    touch-action: pan-x pan-y;
     border: 1px solid var(--rule-strong);
     background-color: #0b0d12;
     box-shadow: var(--rim-highlight), 0 20px 50px rgba(0, 0, 0, 0.45);
+    cursor: zoom-in;
+    transition: border-color 180ms var(--ease-out);
+  }
+
+  .blueprint-frame:hover {
+    border-color: var(--accent);
   }
 
   .pipeline-diagram {
     inline-size: 100%;
     block-size: auto;
+  }
+
+  .caption-row {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
   }
 
   .screen-caption {
@@ -835,6 +856,25 @@
     max-block-size: calc(92dvh - 4rem);
     object-fit: contain;
     background-color: var(--bg-void);
+  }
+
+  #lightbox-img[hidden],
+  .lightbox-svg-stage[hidden] {
+    display: none;
+  }
+
+  .lightbox-svg-stage {
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+    max-block-size: calc(92dvh - 4rem);
+    background-color: #0b0d12;
+    padding: 0.75rem;
+  }
+
+  .lightbox-svg-stage svg {
+    inline-size: 100%;
+    min-inline-size: min(100%, 44rem);
+    block-size: auto;
   }
 
   /* Skills 2x2 Architectural Grid */
@@ -1036,7 +1076,7 @@
     .project-showcase,
     .project-showcase.is-reversed,
     .closing-grid {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
 
     .section-rail {
@@ -1065,6 +1105,16 @@
 
     .container {
       inline-size: min(100% - 2rem, var(--container-max));
+    }
+  }
+
+  @media (max-width: 40rem) {
+    .blueprint-frame .pipeline-diagram {
+      min-inline-size: 36rem;
+    }
+
+    .lightbox-svg-stage svg {
+      min-inline-size: 46rem;
     }
   }
 

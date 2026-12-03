@@ -153,6 +153,7 @@ const translations = {
     captionAtlas: "Arquitetura local do Atlas: guardrail PreToolUse, roteamento de domínio, RAG lexical FTS5/BM25, índice estático pub/sub e orquestração de subagentes.",
     captionSdlc: "Orquestrador autônomo de SDLC: gates 0-token, ledger serial, CLI determinística sobre GitHub Projects V2 e execução multi-agente em worktree isolado.",
     zoomAria: "Ampliar captura de tela do projeto",
+    zoomDiagram: "Ampliar",
     closePreview: "Fechar",
     proj1Title: "Auto Catalog e Control Plane (YE-Labs Hub)",
     proj1Desc:
@@ -291,6 +292,7 @@ const translations = {
     captionAtlas: "Local Atlas architecture: PreToolUse guardrail, domain routing, FTS5/BM25 lexical RAG, static pub/sub code index, and subagent orchestration.",
     captionSdlc: "Autonomous SDLC orchestrator: zero-token gates, serialized ledger, deterministic GitHub Projects V2 CLI, and multi-agent execution in isolated worktrees.",
     zoomAria: "Expand project screenshot",
+    zoomDiagram: "Expand",
     closePreview: "Close",
     proj1Title: "Auto Catalog & Control Plane (YE-Labs Hub)",
     proj1Desc:
@@ -464,24 +466,78 @@ const syncYeleadsView = bindViewSwitcher(
   "yeleads-preview-caption"
 );
 
-/* Native Dialog Lightbox for full-resolution UI inspection */
+/* Native Dialog Lightbox for full-resolution UI & SVG diagram inspection */
 const lightbox = document.getElementById("image-lightbox");
 const lightboxImg = document.getElementById("lightbox-img");
+const lightboxSvgStage = document.getElementById("lightbox-svg-stage");
 const lightboxCaption = document.getElementById("lightbox-caption");
 const lightboxCloseBtn = document.getElementById("lightbox-close-btn");
+
+function openImageLightbox(src, alt, captionText) {
+  if (!lightbox || !lightboxImg || !lightboxSvgStage || !lightboxCaption) return;
+  lightboxSvgStage.hidden = true;
+  lightboxSvgStage.replaceChildren();
+  lightboxImg.hidden = false;
+  lightboxImg.src = src;
+  lightboxImg.alt = alt;
+  lightboxCaption.textContent = captionText;
+  lightbox.showModal();
+}
+
+function openSvgLightbox(svgEl, captionText) {
+  if (!lightbox || !lightboxImg || !lightboxSvgStage || !lightboxCaption || !svgEl) return;
+  lightboxImg.hidden = true;
+  lightboxImg.removeAttribute("src");
+  lightboxSvgStage.hidden = false;
+  lightboxSvgStage.replaceChildren(svgEl.cloneNode(true));
+  lightboxCaption.textContent = captionText;
+  lightbox.showModal();
+}
 
 document.querySelectorAll("[data-lightbox-target]").forEach((trigger) => {
   trigger.addEventListener("click", () => {
     const targetId = trigger.getAttribute("data-lightbox-target");
     const sourceImg = targetId ? document.getElementById(targetId) : null;
-    if (!sourceImg || !lightbox || !lightboxImg || !lightboxCaption) return;
-
-    lightboxImg.src = sourceImg.src;
-    lightboxImg.alt = sourceImg.alt;
-    const captionEl = trigger.nextElementSibling;
-    lightboxCaption.textContent = captionEl?.textContent ?? sourceImg.alt;
-    lightbox.showModal();
+    if (!sourceImg) return;
+    const visualStage = trigger.closest(".visual-stage");
+    const captionEl = visualStage?.querySelector(".screen-caption");
+    openImageLightbox(sourceImg.src, sourceImg.alt, captionEl?.textContent ?? sourceImg.alt);
   });
+});
+
+document.querySelectorAll(".blueprint-frame").forEach((frame) => {
+  const visualStage = frame.closest(".visual-stage");
+  const captionEl = visualStage?.querySelector(".screen-caption");
+  const svgEl = frame.querySelector("svg");
+
+  const triggerDiagramZoom = () => {
+    openSvgLightbox(svgEl, captionEl?.textContent ?? svgEl?.getAttribute("aria-label") ?? "");
+  };
+
+  frame.addEventListener("click", triggerDiagramZoom);
+
+  if (captionEl && !visualStage?.querySelector(".diagram-zoom-btn")) {
+    const row = document.createElement("div");
+    row.className = "caption-row";
+    captionEl.parentNode?.insertBefore(row, captionEl);
+    row.appendChild(captionEl);
+
+    const zoomBtn = document.createElement("button");
+    zoomBtn.type = "button";
+    zoomBtn.className = "inline-action diagram-zoom-btn";
+    zoomBtn.setAttribute("data-i18n", "zoomDiagram");
+    zoomBtn.textContent = (translations[currentLang] ?? translations["pt-BR"]).zoomDiagram;
+    zoomBtn.addEventListener("click", () => {
+      const activeFrame = visualStage?.querySelector(".blueprint-frame:not([hidden])");
+      const activeImg = visualStage?.querySelector(".screen-frame:not([hidden]) img");
+      if (activeFrame) {
+        openSvgLightbox(activeFrame.querySelector("svg"), captionEl.textContent ?? "");
+      } else if (activeImg) {
+        openImageLightbox(activeImg.src, activeImg.alt, captionEl.textContent ?? activeImg.alt);
+      }
+    });
+    row.appendChild(zoomBtn);
+  }
 });
 
 lightboxCloseBtn?.addEventListener("click", () => {
