@@ -1391,14 +1391,26 @@
 
     .print-contact-bar {
       display: flex !important;
+      flex-direction: column;
+      gap: 2pt;
+      margin-block: 4.5pt 6pt !important;
+      padding-block-end: 5.5pt;
+      border-block-end: 0.5pt solid #d1d5db;
+      font-size: 8.5pt;
+      line-height: 1.35;
+      color: #374151 !important;
+    }
+
+    .print-contact-row {
+      display: flex !important;
       flex-wrap: wrap;
       align-items: center;
-      gap: 3.5pt;
-      margin-block: 4pt 6pt !important;
-      padding-block-end: 5pt;
-      border-block-end: 0.5pt solid #d1d5db;
-      font-size: 8pt;
-      color: #374151 !important;
+      gap: 4.5pt;
+    }
+
+    .print-contact-bar strong {
+      font-weight: 600;
+      color: #111827 !important;
     }
 
     .print-contact-bar a {

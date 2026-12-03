@@ -72,6 +72,8 @@ const translations = {
     heroThesis:
       "Desenvolvedor desde 2019 atuando em sistemas financeiros críticos de alto volume (Itaú Unibanco e Banco Modal), APIs em .NET, Java e Node.js, interfaces em Angular e Next.js, mensageria com Kafka/SQS, cloud AWS/Cloudflare Edge e engenharia de IA aplicada (RAG, orquestração de subagentes e MCP).",
     printCv: "Salvar currículo em PDF",
+    printContactAria: "Contato para impressão",
+    printPortfolioLabel: "Portfólio e projetos:",
     archTitle: "Topologia de sistemas em produção",
     archHint: "Selecione uma camada para inspecionar a atuação real",
     archNodesAria: "Camadas de arquitetura",
@@ -213,6 +215,8 @@ const translations = {
     heroThesis:
       "Software developer since 2019 working on high-volume critical financial systems (Itaú Unibanco and Banco Modal), .NET, Java, and Node.js APIs, Angular and Next.js interfaces, Kafka/SQS messaging, AWS & Cloudflare Edge cloud, and applied AI engineering (RAG, subagent orchestration, and MCP).",
     printCv: "Save resume as PDF",
+    printContactAria: "Print contact details",
+    printPortfolioLabel: "Portfolio & projects:",
     archTitle: "Production systems topology",
     archHint: "Select any layer to inspect real production scope",
     archNodesAria: "Architecture layers",
