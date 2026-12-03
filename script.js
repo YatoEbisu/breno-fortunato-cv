@@ -87,7 +87,7 @@ const translations = {
     experienceNote: "2019 até o momento",
     timelineNavAria: "Linha do tempo profissional",
     tlPeriod1: "2023–Atual",
-    exp1Title: "Desenvolvedor Full Stack (.NET / Angular)",
+    exp1Title: "Desenvolvedor Backend (.NET / Java / AWS)",
     exp1Org: "NTT DATA, alocado no Itaú Unibanco · Uberlândia, MG",
     exp1Period: "Jul 2023 a Atual",
     exp1Summary:
@@ -228,7 +228,7 @@ const translations = {
     experienceNote: "2019 to present",
     timelineNavAria: "Career timeline",
     tlPeriod1: "2023–Present",
-    exp1Title: "Full Stack Developer (.NET / Angular)",
+    exp1Title: "Backend Developer (.NET / Java / AWS)",
     exp1Org: "NTT DATA, allocated at Itaú Unibanco · Uberlândia, MG",
     exp1Period: "Jul 2023 to Present",
     exp1Summary:
